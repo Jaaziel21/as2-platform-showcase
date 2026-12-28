@@ -2,7 +2,7 @@
 
 A complete autonomy stack for the Unitree AS2 robot dog, running in simulation: a walking policy trained with reinforcement learning, navigation, missions, automatic charging, layered safety and a web control panel.
 
-![The robot patrolling a warehouse aisle in Isaac Sim](media/warehouse.gif)
+![The robot patrolling a warehouse aisle in Isaac Sim](media/warehouse-patrol.gif)
 
 > **This is a showcase. The source code is private.** This repository holds the demo, the design and the measured results. I am happy to walk through the code in a call.
 
